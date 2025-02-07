@@ -1,0 +1,26 @@
+# AgentX-Examples dependencies
+
+# Core framework
+agentx-core>=0.2.1
+
+# Jupyter / data science
+jupyter>=1.0.0
+notebook>=7.2.0
+ipykernel>=6.29.0
+pandas>=2.2.0
+numpy>=1.26.0
+matplotlib>=3.8.0
+plotly>=5.22.0
+
+# Market data / trading simulation
+ccxt>=4.3.0          # Crypto exchange interface (mock mode)
+ta>=0.11.0           # Technical analysis indicators
+yfinance>=0.2.40     # Yahoo Finance data
+
+# Social media
+tweepy>=4.14.0       # Twitter API v2
+
+# Misc
+python-dotenv>=1.0.0
+rich>=13.7.0
+tqdm>=4.66.0
